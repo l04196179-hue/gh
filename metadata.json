@@ -1,0 +1,10 @@
+{
+  "name": "fitmotion",
+  "description": "Kamera va tana harakati orqali ozish va kardio mashqlar platformasi. Real-time kaloriya va tana harakati monitoringi.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
